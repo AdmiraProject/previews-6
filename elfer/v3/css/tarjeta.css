@@ -1,0 +1,62 @@
+/* tarjeta de auto: catálogo, agencias e inicio */
+.au svg{fill:none;stroke:currentColor;stroke-width:1.5}
+.au{position:relative;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:border-color .2s;min-width:0}
+.au:hover{border-color:#8c8c8c}
+.ft{position:relative;overflow:hidden;background:var(--pale);aspect-ratio:4/3}
+.tr{position:relative;z-index:2;display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;padding:0}
+.tr::-webkit-scrollbar{display:none}
+.tr>*{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;height:100%}
+.tr img{width:100%;height:100%;object-fit:cover}
+.fz{position:absolute;top:50%;z-index:3;width:32px;height:32px;margin-top:-16px;background:#fff;display:grid;place-items:center;opacity:0;transition:opacity .15s}
+.fz.iz{left:8px}.fz.de{right:8px}
+.fz svg{width:16px;height:16px;transition:transform .15s}
+.fz.de:hover svg{transform:translateX(2px)}.fz.iz:hover svg{transform:translateX(-2px)}
+.au:hover .fz,.fz:focus-visible{opacity:1}.fz[disabled]{opacity:0!important;pointer-events:none}
+@media(hover:none){.ft .fz{display:none}}
+.ft.real .tr{animation:real .2s linear}@keyframes real{from{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.ft.real .tr{animation:none}}
+.pts{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:4px;z-index:3;pointer-events:none;filter:drop-shadow(0 0 2px rgba(0,0,0,.5))}
+.pts i{width:16px;height:2px;background:rgba(255,255,255,.55);transition:background .2s}
+.pts i.on,.pts i:first-child:last-child{background:#fff}
+.ft[data-est=a] .pts:has(i:nth-child(1).on),.ft[data-est=b] .pts:has(i:nth-child(2).on){filter:none}
+.ft[data-est=a] .pts:has(i:nth-child(1).on) i,.ft[data-est=b] .pts:has(i:nth-child(2).on) i{background:rgba(17,17,17,.3)}
+.ft[data-est=a] .pts i:nth-child(1).on,.ft[data-est=b] .pts i:nth-child(2).on{background:#111!important}
+.cz{position:absolute;right:12px;top:12px;z-index:3;width:32px;height:32px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .15s}
+.cz::after{content:"";position:absolute;inset:-6px}
+.cz svg{width:18px;height:18px}.cz:hover{transform:scale(1.08)}
+.cz[aria-pressed=true] svg{fill:var(--accent);stroke:var(--accent)}
+.cu{padding:12px 16px;flex:1;display:flex;flex-direction:column}
+.cu h3{font-size:16px;line-height:22px;font-weight:500}
+.cu h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.cu h3 a:focus-visible{outline:0}.cu h3 a:focus-visible::after{outline:2px solid var(--accent);outline-offset:2px}
+.su{margin-top:4px;font-size:14px;line-height:20px;letter-spacing:-.1px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pr{margin-top:12px;border-top:1px solid var(--line);padding-top:12px;font-size:14px;letter-spacing:-.1px}
+.pr span{display:block;line-height:20px;color:var(--soft)}
+.pr b,.lp b{display:block;font-size:28px;line-height:22px;letter-spacing:-1px;font-weight:400;margin:4px 0}
+.pr i,.lp i,.otr i{font-style:normal;font-size:16px;margin-right:2px;vertical-align:2px}
+.pie-au{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:12px;line-height:16px;letter-spacing:0;position:relative;top:0}
+.pr{padding-bottom:15px}
+.pie-au>span{display:flex;gap:8px;align-items:center}.pie-au svg{width:16px;height:16px}
+.cm{position:relative;z-index:3;display:flex;align-items:center;gap:8px;cursor:pointer}
+.pie-au .cm::after{content:"";position:absolute;inset:-14px -12px}
+.cm input,.ca input{appearance:none;-webkit-appearance:none;flex:none;width:16px;height:16px;margin:0;border:1px solid #767676;border-radius:0;background:#fff center/10px no-repeat;transition:background-color .15s,border-color .15s;cursor:pointer}
+.cm input:checked,.ca input:checked{background-color:var(--ink);border-color:var(--ink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M1.500 6.500l3 3 6-7' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E")}
+.cm:hover input,.ca label:hover input{border-color:var(--ink)}
+
+/* seminuevos en el inicio */
+.semc{padding-top:112px}
+.ca-s{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.semc ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}.semc li{display:grid}
+.semc .pieft{margin-top:16px;padding:0;font-size:14px;line-height:20px;color:var(--soft)}
+@media(max-width:1199px){.semc ul{grid-template-columns:1fr 1fr}}
+@media(max-width:767px){.semc{padding-top:80px}.ca-s{display:block}.ca-s .btn{margin-top:24px}.semc ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px calc(-1*var(--pad)) 0;padding:0 var(--pad);scroll-padding:0 var(--pad);scrollbar-width:none}.semc li{flex:0 0 82%;scroll-snap-align:start}}
+@media(min-width:3000px){.cu{padding:18px 22px}.cu h3{font-size:22px;line-height:30px}.su,.pr{font-size:18px;line-height:26px}.pr span{line-height:26px}.pr b,.lp b{font-size:38px;line-height:40px;letter-spacing:-1.5px}.pie-au{font-size:16px;line-height:22px}}
+
+@media(min-width:2200px){.semc .pieft{font-size:17px;line-height:24px}}
+@media(min-width:2200px) and (max-width:2999px){.cu{padding:16px 20px}.cu h3{font-size:20px;line-height:28px}.su,.pr{font-size:17px;line-height:24px}.pr span{line-height:24px}.pr b,.lp b{font-size:34px;line-height:36px;letter-spacing:-1.3px}.pie-au{font-size:15px;line-height:20px}}
+@media(min-width:3600px){
+.semc .pieft{font-size:24px;line-height:34px;margin-top:28px}
+.semc .cu{padding:32px 36px}.semc .cu h3{font-size:38px;line-height:48px}.semc .su,.semc .pr{font-size:28px;line-height:40px}.semc .pr span{line-height:40px}.semc .pr{margin-top:20px;padding:20px 0 24px}.semc .pr b{font-size:64px;line-height:68px;letter-spacing:-2.6px;margin:8px 0}.semc .pr i{font-size:32px;vertical-align:8px}
+.semc .pie-au{font-size:26px;line-height:36px;padding-top:20px}.semc .pie-au svg{width:30px;height:30px}
+.semc .cz{width:64px;height:64px;right:24px;top:24px}.semc .cz svg{width:36px;height:36px}.semc .pts{bottom:20px;gap:8px}.semc .pts i{width:36px;height:4px}
+.semc{padding-top:120px}.semc ul{gap:32px;margin-top:64px}}

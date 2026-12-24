@@ -1,0 +1,15 @@
+/* sin JavaScript: las escenas se vuelven bloques quietos con todo su texto a la vista */
+.pan,.esc,.via,.res-e{height:auto!important}
+.fijo{position:relative!important;top:0!important;height:auto!important;margin:0 auto!important;padding-bottom:64px;overflow:hidden}
+.pan .mv,.rev .mv,.exp .mv{position:relative;top:0;left:0;transform:none!important;width:min(900px,88vw);margin:0 var(--pad)}
+.lla{position:static;height:auto;padding:24px var(--pad) 0}
+.lla li,.reg,#agua .reg,#agua .dial .reg,.via .ll,.ps{position:static!important;opacity:1!important;visibility:visible!important;transform:none!important;width:auto!important;padding:12px var(--pad)}
+.lla li{padding:12px 0}.lla li::before,.lla li::after,.reg>i,.via .ll::before{display:none!important}
+#agua .lado,.cz,.hoj{position:relative!important;inset:auto!important;transform:none!important;margin:0 var(--pad);width:auto}
+#agua .lado{width:min(900px,88vw)!important}.tier,.agua,.vi,.pas,.cur,.gal button{display:none!important}
+.dial{position:relative;opacity:1;background:none}.dial>img{height:auto}#agua .dial .reg{color:inherit}
+.via>.h{position:relative;padding:96px var(--pad) 32px;top:0;left:0}.cam{display:none}.iz3{position:static;width:auto;padding:0}
+.gal ul{display:flex;gap:16px;overflow:auto}.gal li{position:static;flex:none}.tres li{transform:none}
+.res-e{display:none}
+.pan>.h{position:relative;left:auto;width:auto;margin:0;padding:96px var(--pad) 32px}
+.dial{left:0!important;width:auto!important;margin:0!important}.dial>img{margin:0!important;width:100%!important}
