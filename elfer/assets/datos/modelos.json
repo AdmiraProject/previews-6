@@ -1,0 +1,270 @@
+[
+ {
+  "id": "ford-explorer",
+  "marca": "Ford",
+  "nombre": "Explorer",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/ford-explorer-1280.webp",
+  "srcset": "fotos-modelos/ford-explorer-640.webp 640w, fotos-modelos/ford-explorer-1280.webp 1280w, fotos-modelos/ford-explorer-1920.webp 1920w, fotos-modelos/ford-explorer-2560.webp 2560w",
+  "unidades": 3,
+  "fuente": "motorpasion.com.mx/industria/ford-explorer-2020-precios… ; noticias.autocosmos.com.mx/2024/09/10/ford-explorer-2025-llega-a-mexico…",
+  "pendiente": false
+ },
+ {
+  "id": "ford-lobo",
+  "marca": "Ford",
+  "nombre": "Lobo",
+  "carroceria": "Pickup",
+  "combustible": [
+   "Gasolina",
+   "Híbrido"
+  ],
+  "foto": "fotos-modelos/ford-lobo-1280.webp",
+  "srcset": "fotos-modelos/ford-lobo-640.webp 640w, fotos-modelos/ford-lobo-1280.webp 1280w, fotos-modelos/ford-lobo-1920.webp 1920w, fotos-modelos/ford-lobo-2560.webp 2560w",
+  "unidades": 3,
+  "fuente": "clusterindustrial.com.mx/ford-lobo-tremor-high-2023-ya-disponible-en-mexico ; autosnuevos.mx/marca/ford/modelo/lobo-2025",
+  "pendiente": false
+ },
+ {
+  "id": "ford-territory",
+  "marca": "Ford",
+  "nombre": "Territory",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/ford-territory-1280.webp",
+  "srcset": "fotos-modelos/ford-territory-640.webp 640w, fotos-modelos/ford-territory-1280.webp 1280w, fotos-modelos/ford-territory-1920.webp 1920w, fotos-modelos/ford-territory-2560.webp 2560w",
+  "unidades": 6,
+  "fuente": "noticias.autocosmos.com.mx/2022/09/12/ford-territory-2023-llega-a-mexico… ; autocosmos.com.mx/catalogo/2025/ford/territory/dark-edition/171607",
+  "pendiente": false
+ },
+ {
+  "id": "ford-ranger",
+  "marca": "Ford",
+  "nombre": "Ranger",
+  "carroceria": "Pickup",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/ford-ranger-1280.webp",
+  "srcset": "fotos-modelos/ford-ranger-640.webp 640w, fotos-modelos/ford-ranger-1280.webp 1280w, fotos-modelos/ford-ranger-1920.webp 1920w, fotos-modelos/ford-ranger-2560.webp 2560w",
+  "unidades": 3,
+  "fuente": "noticias.autocosmos.com.mx/2023/04/25/ford-ranger-2023-llega-a-mexico… ; motorpasion.com.mx/industria/ford-ranger-2020-precios-versiones-equipamiento-mexico",
+  "pendiente": false
+ },
+ {
+  "id": "ford-escape",
+  "marca": "Ford",
+  "nombre": "Escape",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina",
+   "Híbrido"
+  ],
+  "foto": "fotos-modelos/ford-escape-1280.webp",
+  "srcset": "fotos-modelos/ford-escape-640.webp 640w, fotos-modelos/ford-escape-1280.webp 1280w, fotos-modelos/ford-escape-1920.webp 1920w, fotos-modelos/ford-escape-2560.webp 2560w",
+  "unidades": 3,
+  "fuente": "motorpasion.com.mx/industria/ford-escape-2020-precios-versiones-equipamiento-mexico ; xataka.com.mx/automovil/ford-escape-hibrida-2021-llega-a-mexico…",
+  "pendiente": false
+ },
+ {
+  "id": "ford-maverick",
+  "marca": "Ford",
+  "nombre": "Maverick",
+  "carroceria": "Pickup",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/ford-maverick-1280.webp",
+  "srcset": "fotos-modelos/ford-maverick-640.webp 640w, fotos-modelos/ford-maverick-1280.webp 1280w, fotos-modelos/ford-maverick-1920.webp 1920w, fotos-modelos/ford-maverick-2560.webp 2560w",
+  "unidades": 1,
+  "fuente": "motorpasion.com.mx/industria/ford-maverick-2025-precios-versiones-mexico",
+  "pendiente": false
+ },
+ {
+  "id": "ford-bronco-sport",
+  "marca": "Ford",
+  "nombre": "Bronco Sport",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/ford-bronco-sport-1280.webp",
+  "srcset": "fotos-modelos/ford-bronco-sport-640.webp 640w, fotos-modelos/ford-bronco-sport-1280.webp 1280w, fotos-modelos/ford-bronco-sport-1920.webp 1920w, fotos-modelos/ford-bronco-sport-2560.webp 2560w",
+  "unidades": 1,
+  "fuente": "motorpasion.com.mx/industria/ford-bronco-sport-precios-versiones-equipamiento-mexico",
+  "pendiente": false
+ },
+ {
+  "id": "mazda-cx-5",
+  "marca": "Mazda",
+  "nombre": "CX-5",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/mazda-cx-5-1280.webp",
+  "srcset": "fotos-modelos/mazda-cx-5-640.webp 640w, fotos-modelos/mazda-cx-5-1280.webp 1280w, fotos-modelos/mazda-cx-5-1920.webp 1920w, fotos-modelos/mazda-cx-5-2560.webp 2560w",
+  "unidades": 5,
+  "fuente": "mazda.mx ficha_tecnica_mazda-cx-5-polymetal-2021.pdf",
+  "pendiente": false
+ },
+ {
+  "id": "mazda-cx-3",
+  "marca": "Mazda",
+  "nombre": "CX-3",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/mazda-cx-3-1280.webp",
+  "srcset": "fotos-modelos/mazda-cx-3-640.webp 640w, fotos-modelos/mazda-cx-3-1280.webp 1280w, fotos-modelos/mazda-cx-3-1600.webp 1600w",
+  "unidades": 1,
+  "fuente": "Foto y carpeta del cliente; sin fuente independiente, validar",
+  "pendiente": false
+ },
+ {
+  "id": "mazda-cx-30",
+  "marca": "Mazda",
+  "nombre": "CX-30",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/mazda-cx-30-1280.webp",
+  "srcset": "fotos-modelos/mazda-cx-30-640.webp 640w, fotos-modelos/mazda-cx-30-1280.webp 1280w, fotos-modelos/mazda-cx-30-1920.webp 1920w, fotos-modelos/mazda-cx-30-2560.webp 2560w",
+  "unidades": 1,
+  "fuente": "mazda.mx ficha_tecnica_mazda_cx-30_2020.pdf ; motorpasion.com.mx/industria/mazda-cx-30-2020-precios-versiones-equipamiento-mexico",
+  "pendiente": false
+ },
+ {
+  "id": "mazda-2-hatchback",
+  "marca": "Mazda",
+  "nombre": "Mazda2 Hatchback",
+  "carroceria": "Hatchback",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/mazda-2-hatchback-1280.webp",
+  "srcset": "fotos-modelos/mazda-2-hatchback-640.webp 640w, fotos-modelos/mazda-2-hatchback-1280.webp 1280w, fotos-modelos/mazda-2-hatchback-1920.webp 1920w, fotos-modelos/mazda-2-hatchback-2560.webp 2560w",
+  "unidades": 2,
+  "fuente": "noticias.autocosmos.com.mx/…/mazda2-hatchback-2024-llega-a-mexico…",
+  "pendiente": false
+ },
+ {
+  "id": "mazda-2-sedan",
+  "marca": "Mazda",
+  "nombre": "Mazda2 Sedán",
+  "carroceria": "Sedán",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/mazda-2-sedan-1280.webp",
+  "srcset": "fotos-modelos/mazda-2-sedan-640.webp 640w, fotos-modelos/mazda-2-sedan-1280.webp 1280w, fotos-modelos/mazda-2-sedan-1920.webp 1920w, fotos-modelos/mazda-2-sedan-2560.webp 2560w",
+  "unidades": 2,
+  "fuente": "noticias.autocosmos.com.mx/2023/09/19/nuevo-mazda2-sedan-2024-llega-a-mexico…",
+  "pendiente": false
+ },
+ {
+  "id": "mazda-3-sedan",
+  "marca": "Mazda",
+  "nombre": "Mazda3 Sedán",
+  "carroceria": "Sedán",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/mazda-3-sedan-1280.webp",
+  "srcset": "fotos-modelos/mazda-3-sedan-640.webp 640w, fotos-modelos/mazda-3-sedan-1280.webp 1280w, fotos-modelos/mazda-3-sedan-1920.webp 1920w, fotos-modelos/mazda-3-sedan-2560.webp 2560w",
+  "unidades": 4,
+  "fuente": "mazda.mx ficha_tecnica_mazda3_sedan_2020.pdf ; motorpasion.com.mx/industria/mazda-3-sedan-2024-precio-mexico",
+  "pendiente": false
+ },
+ {
+  "id": "mazda-3-hatchback",
+  "marca": "Mazda",
+  "nombre": "Mazda3 Hatchback",
+  "carroceria": "Hatchback",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/mazda-3-hatchback-1280.webp",
+  "srcset": "fotos-modelos/mazda-3-hatchback-640.webp 640w, fotos-modelos/mazda-3-hatchback-1280.webp 1280w, fotos-modelos/mazda-3-hatchback-1600.webp 1600w",
+  "unidades": 1,
+  "fuente": "motorpasion.com.mx/industria/mazda-3-hatchback-2024-precio-mexico",
+  "pendiente": false
+ },
+ {
+  "id": "volvo-xc40",
+  "marca": "Volvo",
+  "nombre": "XC40",
+  "carroceria": "SUV",
+  "combustible": [
+   "Híbrido ligero"
+  ],
+  "foto": "fotos-modelos/volvo-xc40-1133.webp",
+  "srcset": "fotos-modelos/volvo-xc40-640.webp 640w, fotos-modelos/volvo-xc40-1133.webp 1133w",
+  "unidades": 1,
+  "fuente": "Texto y foto del cliente; autocosmos.com.mx catálogo Volvo",
+  "pendiente": false
+ },
+ {
+  "id": "volvo-xc60",
+  "marca": "Volvo",
+  "nombre": "XC60",
+  "carroceria": "SUV",
+  "combustible": [
+   "Híbrido enchufable"
+  ],
+  "foto": "fotos-modelos/volvo-xc60-1133.webp",
+  "srcset": "fotos-modelos/volvo-xc60-640.webp 640w, fotos-modelos/volvo-xc60-1133.webp 1133w",
+  "unidades": 2,
+  "fuente": "Texto y foto del cliente (versión y puerto de carga); autocosmos.com.mx catálogo Volvo",
+  "pendiente": false
+ },
+ {
+  "id": "volvo-ex30",
+  "marca": "Volvo",
+  "nombre": "EX30",
+  "carroceria": "SUV",
+  "combustible": [
+   "Eléctrico"
+  ],
+  "foto": "fotos-modelos/volvo-ex30-1132.webp",
+  "srcset": "fotos-modelos/volvo-ex30-640.webp 640w, fotos-modelos/volvo-ex30-1132.webp 1132w",
+  "unidades": 1,
+  "fuente": "noticias.autocosmos.com.mx/2023/09/14/volvo-ex30…",
+  "pendiente": false
+ },
+ {
+  "id": "jetour-t1",
+  "marca": "Jetour",
+  "nombre": "T1",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/jetour-t1-1280.webp",
+  "srcset": "fotos-modelos/jetour-t1-640.webp 640w, fotos-modelos/jetour-t1-1280.webp 1280w, fotos-modelos/jetour-t1-1920.webp 1920w, fotos-modelos/jetour-t1-2560.webp 2560w",
+  "unidades": 1,
+  "fuente": "noticias.autocosmos.com.mx/2025/08/01/jetour-t1-llega-a-mexico…",
+  "pendiente": false
+ },
+ {
+  "id": "jetour-t2",
+  "marca": "Jetour",
+  "nombre": "T2",
+  "carroceria": "SUV",
+  "combustible": [
+   "Gasolina"
+  ],
+  "foto": "fotos-modelos/jetour-t2-1280.webp",
+  "srcset": "fotos-modelos/jetour-t2-640.webp 640w, fotos-modelos/jetour-t2-1280.webp 1280w, fotos-modelos/jetour-t2-1920.webp 1920w, fotos-modelos/jetour-t2-2560.webp 2560w",
+  "unidades": 1,
+  "fuente": "noticias.autocosmos.com.mx/2024/08/29/jetour-t2-2025-llega-a-mexico…",
+  "pendiente": false
+ }
+]
