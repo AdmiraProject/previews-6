@@ -1,0 +1,93 @@
+@font-face{font-family:"Shippori Mincho";src:url(../fuentes/mincho-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Shippori Mincho";src:url(../fuentes/mincho-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+ --fuente:"Shippori Mincho",Georgia,serif;--peso:500;--peso-fuerte:600;--peso-titulo:500;
+ --espacio-titulo:0;--linea-titulo:1.2;--linea-texto:1.6;
+ --texto:max(18px,min(.94vw,2.3vh));
+ --frase:max(30px,min(2.8vw,6vh));
+ --titulo:max(38px,min(3.6vw,8vh));--titulo-visita:max(34px,min(3.2vw,7vh));--titulo-lado:max(38px,min(3.6vw,8vh));
+ --barra:max(54px,min(3.75vw,6vh));--hueco:var(--barra);
+ --logo:max(132px,min(9.6vw,16vh));
+ --ancho-lugar:min(50vw,1740px);--foco-visita:42% 60%;
+}
+.v{line-height:1.45}.err{padding-top:.3em;min-height:1.75em}
+
+/* barra */
+.barra{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:var(--barra);padding:0 max(20px,2.45vw);background:#fff}
+.barra nav{display:flex;gap:1.6em}.barra a,.barra button{text-decoration:none;line-height:1;padding:.8em 0}
+.barra .logo{padding:0}.barra .logo img{width:auto;height:calc(var(--barra)*.6)}
+.barra .cita{justify-self:end}.abre{display:none}
+@media(hover:hover){.barra nav a:hover,.barra .cita:hover,.abre:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.35em}}
+[id]{scroll-margin-top:var(--barra)}
+
+/* fotos */
+.foto{position:relative;margin-bottom:var(--hueco)}
+.foto img{width:100%;height:min(65.3125vw,calc(100svh - var(--barra)));object-fit:cover}
+.portada .pie-foto{left:40%}
+.pie-foto{position:absolute;left:0;right:0;bottom:0;padding:0 var(--margen) max(24px,min(2.2vw,4vh));text-align:center}
+.pie-foto h1,.pie-foto h2,.resenas h2{font:500 var(--frase)/1.25 var(--fuente);letter-spacing:.02em}
+.pie-foto p{margin-top:.3em}.pie-foto .boton{margin-top:1.1em}
+.pie-foto .liga{display:inline-block;padding:.7em 0 .5em}
+.izq .pie-foto{right:50%}.der .pie-foto{left:58%}
+.retrato img{object-position:50% 0}.amatista img{object-position:50% 64%}.cadena img{object-position:50% 100%}.cadena .pie-foto{top:9%;bottom:auto;padding-bottom:0}.perlas>div+div img{object-position:50% 100%}
+.silueta img{object-position:0 0}
+
+/* pares */
+.par{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 var(--hueco)}
+.par>div{position:relative}.par img{width:100%;height:min(66.2vw,calc(100svh - var(--barra)));object-fit:cover}
+.tercera{display:none}
+.lugar .pie-foto{color:#fff;padding-top:9em;background:linear-gradient(#0000,#0009)}
+
+/* reseñas */
+.resenas{padding:var(--hueco) 0 calc(var(--hueco)*2)}.resenas h2{padding:0 10px;margin-bottom:.6em}
+.tira{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 10px}
+.tira img{width:100%;height:min(32.7vw,62svh);object-fit:cover}
+.tira figcaption{display:grid;gap:.35em;padding:1em 1.5em 0 0}
+.quien{font-weight:600}.marca{display:flex;align-items:center;gap:.5em}.marca svg{height:1em;width:auto}.marca .est{margin-right:.4em}
+.inicio .pie{border:0}
+
+/* menú */
+#menu{position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;background:#fff;color:var(--tinta);padding:0 20px}
+#menu:target{display:block;z-index:9}
+#menu .cierra{display:inline-flex;align-items:center;height:40px;margin:10px 0 0 -.4em;padding:0 .4em;text-decoration:none}#menu .cierra:focus-visible{outline-offset:0}
+#menu nav{display:grid;justify-items:center;gap:.3em;padding-top:16vh}#menu nav a{font-size:38px;line-height:1.6;text-decoration:none}
+
+@media(min-width:1800px) and (min-aspect-ratio:21/9){
+ :root{--texto:max(18px,min(1vw,2.85vh));--frase:max(30px,min(4vw,12.6vh));--titulo:max(38px,min(4vw,11.5vh));--titulo-lado:max(38px,min(4vw,11.5vh))}
+ .pie-foto h1,.pie-foto h2,.resenas h2{line-height:1.12}
+ .portada .pie-foto p{margin-top:.8em}.resenas{padding-bottom:var(--hueco)}
+ .foto img{height:min(27.6vw,calc(100svh - var(--barra)))}
+ .portada .pie-foto,.cadena .pie-foto{left:0;right:58%;top:auto;bottom:50%;transform:translateY(50%);padding-bottom:0}
+ .arracadas .pie-foto,.amatista .pie-foto{bottom:50%;transform:translateY(50%);padding-bottom:0;right:62%}
+ .izq .pie-foto{right:42%}.izq .pie-foto,.der .pie-foto{bottom:50%;transform:translateY(50%);padding-bottom:0}
+ .par img{height:min(27.6vw,calc(100svh - var(--barra)))}
+ .lugar{grid-template-columns:repeat(3,1fr)}.lugar .tercera{display:block}.lugar img{height:min(23.7vw,calc(100svh - var(--barra)))}
+ .tira img{height:auto;aspect-ratio:1}.tira figure{display:grid;grid-template-columns:1fr 1fr;align-items:end}.tira figcaption{padding:0 1.5em}
+}
+/* el lugar: tres juntas desde 1990 px, a pixel real */
+@media(min-width:1990px) and (max-aspect-ratio:2333/1000){
+ .lugar{grid-template-columns:repeat(3,1fr)}.lugar .tercera{display:block}
+ .lugar img{height:min(44vw,1200px,calc(100svh - var(--barra)))}
+}
+/* la foto mide 3500 px: no crece más y lo que sobra es blanco */
+@media(min-width:3501px) and (max-aspect-ratio:2333/1000){.silueta img{width:3500px;height:min(65.3125vw,2286px,calc(100svh - var(--barra)))}}
+@media(min-width:768px) and (max-width:999px){.portada img{height:min(84vw,calc(100svh - var(--barra)));object-position:75% 50%}}
+@media(max-width:999px){.barra nav{display:none}.abre{display:block;justify-self:start}}
+@media(max-width:767px){
+ :root{--barra:60px;--hueco:44px;--logo:132px}
+ .barra{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);padding:0 16px}.barra .logo img{height:26px}.barra .cita{font-size:16px;white-space:nowrap}.abre{font-size:16px}
+ .foto img{height:min(205.2vw,calc(100svh - var(--barra)))}
+ .pie-foto,.portada .pie-foto,.izq .pie-foto,.der .pie-foto{left:0;right:0;padding-bottom:28px}
+ .arriba .pie-foto{top:0;bottom:auto;padding:36px 20px 0}
+ .par{grid-template-columns:1fr;gap:10px}.par img{height:auto;aspect-ratio:3/4}
+ .retrato img{object-position:50% 100%}.silueta img{object-position:50% 100%}
+ .tira{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78vw;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.tira figure{scroll-snap-align:center}.tira img{height:78vw}
+ .cadena .pie-foto{top:14%;padding-bottom:0}
+}
+@media(max-width:359px){
+ .barra{grid-template-columns:auto 1fr auto;padding:0 14px}.barra .logo{justify-self:center}.barra .logo img{height:22px}
+}
+@media(max-width:999px){.amatista h2,.silueta h2{font-size:min(28px,7.4vw);white-space:nowrap}}
+@media(min-width:768px) and (max-width:999px){.silueta .pie-foto{left:52%;padding-inline:0}}
+/* aparición suave, solo con JS */
+.js .foto:not(.portada) picture,.js .par picture{transition:opacity .8s ease}.js .espera picture{opacity:0}
